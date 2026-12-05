@@ -1,4 +1,4 @@
-/**
+﻿/**
  * Contains all English texts
  */
 
@@ -22,39 +22,39 @@ const textsEn = {
     arthur: "Felix Kipkorir",
   },
   about: {
-    altPicture: "Profile picture",
-    desc: "Dedicated software engineer with strong skills in software development, networking, and applied AI. I build reliable solutions that solve real problems and I enjoy learning fast in dynamic tech environments.",
-    seeCV: "View Resume",
+    altPicture: "Felix Kipkorir profile picture",
+    desc: "Dedicated Software Engineer with a strong foundation in software development, networking, and artificial intelligence. Skilled in designing, developing, and testing reliable full-stack systems, backend APIs, and applied ML workflows.",
+    seeCV: "Download CV",
     timeline: {
       ensimag: {
         name: "Zetech University",
-        desc: "BSc in Software Engineering",
+        desc: "BSc in Software Engineering — Graduated 2025",
         date: "2022 - 2025",
-      },
-      oxyl: {
-        name: "Kenya School of Agriculture",
-        desc: "Software Engineer - System support, networking, and software service operations",
-        date: "2025",
       },
       upc: {
         name: "Zetech University",
-        desc: "Electoral Systems Support Specialist (Software) - secure election platform operations",
-        date: "2025",
+        desc: "Electoral System Specialist — Online voting app (PHP/MySQL), Docker, Kubernetes & CI/CD",
+        date: "Sept 2024 - Mar 2025",
       },
-      aiTrainingDataContributor: {
-        name: "AI Training Data Video Contributor",
-        desc: "Video dataset annotation, labeling, and AI model training support",
-        date: "2026 - Present",
+      oxyl: {
+        name: "Kenya School of Agriculture",
+        desc: "Software Engineer — Student management system (Java/SQL), time-series ML & network security",
+        date: "Apr 2025 - Aug 2025",
       },
       pictusLabs: {
         name: "Pictus Labs",
-        desc: "Software Developer - scalable systems development and technical consulting",
-        date: "2026 - Present",
+        desc: "Technical Software Support — Live production support, bug escalation, QA & client onboarding",
+        date: "Apr 2026 - Present",
+      },
+      aiTrainingDataContributor: {
+        name: "AI & Applied ML / Agents",
+        desc: "Python, Scikit-learn, PyTorch, TensorFlow, IBM WatsonX AI & LangChain agent implementations",
+        date: "2025 - Present",
       },
       sopra: {
-        name: "Technical Focus",
-        desc: "REST APIs, Flask, Django REST Framework, SQLAlchemy, and cloud tooling",
-        date: "2018 - Present",
+        name: "Home Server & DevOps",
+        desc: "Self-hosted Linux/WSL server with Docker, Nextcloud, Plex, Tailscale & REST APIs",
+        date: "2023 - Present",
       },
     },
   },

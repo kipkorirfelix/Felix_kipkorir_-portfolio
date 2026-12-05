@@ -1,4 +1,4 @@
-import { ParallaxLayer } from "@react-spring/parallax";
+﻿import { ParallaxLayer } from "@react-spring/parallax";
 import Image from "next/image";
 import Timeline from "./components/Timeline";
 import "./style/about.css";
@@ -70,14 +70,14 @@ function About() {
           <div
             ref={descRef}
             className={cn(
-              "mx-12 max-w-[400px] text-sm transition-all duration-500 ease-in-out lg:text-base",
+              "mx-8 max-w-[420px] text-center text-sm leading-relaxed transition-all duration-500 ease-in-out lg:text-base",
               descVisible ? "" : "-translate-x-40 opacity-0"
             )}
           >
             {texts.about.desc}
           </div>
 
-          <Link href="/FELIX_KIPKORIR_CV.pdf" target="_blank">
+          <Link href="/FELIX_KIPKORIR_CV.pdf" target="_blank" rel="noopener noreferrer">
             <Button
               ref={cvRef}
               text={texts.about.seeCV}
@@ -118,3 +118,4 @@ function About() {
 }
 
 export default About;
+

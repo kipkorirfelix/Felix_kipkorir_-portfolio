@@ -11,10 +11,10 @@ export const siteLinks = {
   phone: "tel:+254797751084",
 };
 
-export const baseMetadata: Metadata = {
+const metadataInfos: Metadata = {
   title: "Felix Kipkorir | Software Engineer",
   description:
-    "Software Engineer experienced in full-stack web systems, backend APIs, applied machine learning, and Linux/Docker infrastructure.",
+    "Software Engineer skilled in software development, networking, backend APIs, applied AI, and Linux/Docker infrastructure.",
   metadataBase: new URL(SITE_URL),
   alternates: {
     canonical: "/",
@@ -22,7 +22,7 @@ export const baseMetadata: Metadata = {
   openGraph: {
     title: "Felix Kipkorir | Software Engineer",
     description:
-      "Portfolio, technical experience, machine learning and backend projects, and CV.",
+      "Portfolio of Felix Kipkorir — Software Engineer, projects, experience timeline, and CV.",
     url: SITE_URL,
     siteName: "Felix Kipkorir Portfolio",
     images: [
@@ -36,3 +36,5 @@ export const baseMetadata: Metadata = {
     type: "website",
   },
 };
+
+export default metadataInfos;

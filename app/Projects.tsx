@@ -1,4 +1,4 @@
-import { useEffect, useState } from "react";
+﻿import { useEffect, useState } from "react";
 import { ParallaxLayer } from "@react-spring/parallax";
 import Project from "./components/Project";
 import { useOnScreen } from "./hooks/useOnScreen";
@@ -77,7 +77,7 @@ function Projects() {
       speed={0}
       className="h-min-[600px] flex items-center justify-center bg-blue-9 dark:bg-blue-4"
     >
-      <div className="flex h-full w-full flex-col justify-center lg:h-4/5 lg:min-h-[600px] lg:flex-row">
+      <div className="mx-auto flex h-full w-full max-w-7xl flex-col justify-center gap-4 px-4 lg:h-4/5 lg:min-h-[600px] lg:flex-row lg:gap-6 lg:px-8">
         {PROJECT_CARDS.map((projectCard) => (
           <AnimatedProjectCard
             key={projectCard.id}
@@ -94,3 +94,4 @@ function Projects() {
 }
 
 export default Projects;
+
