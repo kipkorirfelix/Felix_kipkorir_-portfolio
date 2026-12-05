@@ -35,6 +35,7 @@ import securityIcon from "../public/img/skills/cybersecurity.svg";
 
 export interface SubSkillItem {
   name: string;
+  image: StaticImageData;
   image_path: StaticImageData;
 }
 
@@ -42,6 +43,7 @@ export interface SkillCategoryItem {
   id: number;
   title: string;
   name: string;
+  image: StaticImageData;
   image_path: StaticImageData;
   subSkills: SubSkillItem[];
 }
@@ -51,78 +53,79 @@ const skills: SkillCategoryItem[] = [
     id: 1,
     title: "Languages",
     name: "Languages",
-    image_path: pythonIcon,
+    image: pythonIcon, image_path: pythonIcon,
     subSkills: [
-      { name: "Java", image_path: javaIcon },
-      { name: "C++", image_path: cppIcon },
-      { name: "Python", image_path: pythonIcon },
-      { name: "Rust", image_path: cIcon },
+      { name: "Java", image: javaIcon , image_path: javaIcon  },
+      { name: "C++", image: cppIcon , image_path: cppIcon  },
+      { name: "Python", image: pythonIcon , image_path: pythonIcon  },
+      { name: "Rust", image: cIcon , image_path: cIcon  },
     ],
   },
   {
     id: 2,
     title: "Web Dev",
     name: "Web Dev",
-    image_path: webTechIcon,
+    image: webTechIcon, image_path: webTechIcon,
     subSkills: [
-      { name: "HTML / CSS", image_path: webTechIcon },
-      { name: "JavaScript", image_path: jsIcon },
-      { name: "PHP", image_path: phpIcon },
+      { name: "HTML / CSS", image: webTechIcon , image_path: webTechIcon  },
+      { name: "JavaScript", image: jsIcon , image_path: jsIcon  },
+      { name: "PHP", image: phpIcon , image_path: phpIcon  },
     ],
   },
   {
     id: 3,
     title: "Databases",
     name: "Databases",
-    image_path: postgresIcon,
+    image: postgresIcon, image_path: postgresIcon,
     subSkills: [
-      { name: "SQL", image_path: sqliteIcon },
-      { name: "MySQL", image_path: mysqlIcon },
-      { name: "PostgreSQL", image_path: postgresIcon },
+      { name: "SQL", image: sqliteIcon , image_path: sqliteIcon  },
+      { name: "MySQL", image: mysqlIcon , image_path: mysqlIcon  },
+      { name: "PostgreSQL", image: postgresIcon , image_path: postgresIcon  },
     ],
   },
   {
     id: 4,
     title: "Frameworks",
     name: "Frameworks",
-    image_path: reactIcon,
+    image: reactIcon, image_path: reactIcon,
     subSkills: [
-      { name: "React", image_path: reactIcon },
-      { name: "Vue.js", image_path: astroIcon },
-      { name: "Django", image_path: djangoIcon },
-      { name: "Bootstrap", image_path: bootstrapIcon },
-      { name: "Node.js", image_path: nodeIcon },
-      { name: "Laravel", image_path: flaskIcon },
+      { name: "React", image: reactIcon , image_path: reactIcon  },
+      { name: "Vue.js", image: astroIcon , image_path: astroIcon  },
+      { name: "Django", image: djangoIcon , image_path: djangoIcon  },
+      { name: "Bootstrap", image: bootstrapIcon , image_path: bootstrapIcon  },
+      { name: "Node.js", image: nodeIcon , image_path: nodeIcon  },
+      { name: "Laravel", image: flaskIcon , image_path: flaskIcon  },
     ],
   },
   {
     id: 5,
     title: "AI & ML",
     name: "AI & ML",
-    image_path: aiIcon,
+    image: aiIcon, image_path: aiIcon,
     subSkills: [
-      { name: "Jupyter", image_path: jupyterIcon },
-      { name: "Scikit-learn", image_path: sklearnIcon },
-      { name: "PyTorch", image_path: pytorchIcon },
-      { name: "TensorFlow", image_path: tensorflowIcon },
-      { name: "IBM WatsonX AI", image_path: aiIcon },
-      { name: "LangChain Agents", image_path: llmsIcon },
+      { name: "Jupyter", image: jupyterIcon , image_path: jupyterIcon  },
+      { name: "Scikit-learn", image: sklearnIcon , image_path: sklearnIcon  },
+      { name: "PyTorch", image: pytorchIcon , image_path: pytorchIcon  },
+      { name: "TensorFlow", image: tensorflowIcon , image_path: tensorflowIcon  },
+      { name: "IBM WatsonX AI", image: aiIcon , image_path: aiIcon  },
+      { name: "LangChain Agents", image: llmsIcon , image_path: llmsIcon  },
     ],
   },
   {
     id: 6,
     title: "DevOps & Net",
     name: "DevOps & Net",
-    image_path: dockerIcon,
+    image: dockerIcon, image_path: dockerIcon,
     subSkills: [
-      { name: "Git", image_path: gitIcon },
-      { name: "Docker", image_path: dockerIcon },
-      { name: "Linux", image_path: linuxIcon },
-      { name: "Kubernetes", image_path: kubernetesIcon },
-      { name: "Networking", image_path: networkingIcon },
-      { name: "Network Security", image_path: securityIcon },
+      { name: "Git", image: gitIcon , image_path: gitIcon  },
+      { name: "Docker", image: dockerIcon , image_path: dockerIcon  },
+      { name: "Linux", image: linuxIcon , image_path: linuxIcon  },
+      { name: "Kubernetes", image: kubernetesIcon , image_path: kubernetesIcon  },
+      { name: "Networking", image: networkingIcon , image_path: networkingIcon  },
+      { name: "Network Security", image: securityIcon , image_path: securityIcon  },
     ],
   },
 ];
 
 export default skills;
+
