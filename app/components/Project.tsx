@@ -33,7 +33,13 @@ export default function Project({
     >
       <div>
         <div className="relative mb-3 h-36 w-full overflow-hidden rounded-xl sm:h-40">
-          <Image ${title}`} alt="{`${texts.projects.altProjects}:" className="object-cover transition-transform duration-500 group-hover:scale-105" fill sizes="(max-width: 640px) 100vw, (max-width: 1024px) 50vw, 33vw" src="{image_path}"/>
+          <Image
+            src={image_path}
+            alt={`${texts.projects.altProjects}: ${title}`}
+            fill
+            sizes="(max-width: 640px) 100vw, (max-width: 1024px) 50vw, 33vw"
+            className="object-cover transition-transform duration-500 group-hover:scale-105"
+          />
         </div>
         <h3 className="mb-2 text-base font-bold leading-snug text-sky-100 sm:text-lg">
           {title}
