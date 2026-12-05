@@ -22,7 +22,7 @@ function Skill({ id, className = "" }: Props) {
           fontJersey15.className
         )}
       >
-        {(selectedSkill?.name ?? (selectedSkill as { title?: string } | undefined)?.title)}
+        {((selectedSkill?.title ?? selectedSkill?.name) ?? selectedSkill?.name)}
       </span>
 
       <span className="mb-2 mt-1 h-px w-4/5 self-center bg-blue-1" />
@@ -44,4 +44,5 @@ function Skill({ id, className = "" }: Props) {
 }
 
 export default Skill;
+
 

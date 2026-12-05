@@ -1,6 +1,8 @@
 ﻿/**
- * Skills & Tools (English) — matched directly with CV & GitHub stack
+ * Skills & Tools (English) — categorized to match CV 1.1 & Skill.tsx
  */
+
+import type { StaticImageData } from "next/image";
 
 import javaIcon from "../public/img/skills/java.svg";
 import cppIcon from "../public/img/skills/cpp.svg";
@@ -31,46 +33,96 @@ import kubernetesIcon from "../public/img/skills/kubernetes.svg";
 import networkingIcon from "../public/img/skills/networking.svg";
 import securityIcon from "../public/img/skills/cybersecurity.svg";
 
-const skills = [
-  // Programming Languages (CV: Java, C++, Python, Rust)
-  { id: 1, name: "Java", image_path: javaIcon },
-  { id: 2, name: "C++", image_path: cppIcon },
-  { id: 3, name: "Python", image_path: pythonIcon },
-  { id: 4, name: "Rust", image_path: cIcon },
+export interface SubSkillItem {
+  name: string;
+  image_path: StaticImageData;
+}
 
-  // Web Development (CV: HTML, JavaScript, CSS, PHP)
-  { id: 5, name: "HTML / CSS", image_path: webTechIcon },
-  { id: 6, name: "JavaScript", image_path: jsIcon },
-  { id: 7, name: "PHP", image_path: phpIcon },
+export interface SkillCategoryItem {
+  id: number;
+  title: string;
+  name: string;
+  image_path: StaticImageData;
+  subSkills: SubSkillItem[];
+}
 
-  // Databases (CV: SQL, MySQL, PostgreSQL)
-  { id: 8, name: "SQL", image_path: sqliteIcon },
-  { id: 9, name: "MySQL", image_path: mysqlIcon },
-  { id: 10, name: "PostgreSQL", image_path: postgresIcon },
-
-  // Frameworks (CV: React, Vue.js, Django, Bootstrap, Node.js, Laravel)
-  { id: 11, name: "React", image_path: reactIcon },
-  { id: 12, name: "Vue.js", image_path: astroIcon },
-  { id: 13, name: "Django", image_path: djangoIcon },
-  { id: 14, name: "Bootstrap", image_path: bootstrapIcon },
-  { id: 15, name: "Node.js", image_path: nodeIcon },
-  { id: 16, name: "Laravel", image_path: flaskIcon },
-
-  // Artificial Intelligence (CV: Jupyter, Scikit-learn, PyTorch, TensorFlow, WatsonX/LangChain)
-  { id: 17, name: "Jupyter", image_path: jupyterIcon },
-  { id: 18, name: "Scikit-learn", image_path: sklearnIcon },
-  { id: 19, name: "PyTorch", image_path: pytorchIcon },
-  { id: 20, name: "TensorFlow", image_path: tensorflowIcon },
-  { id: 21, name: "IBM WatsonX AI", image_path: aiIcon },
-  { id: 22, name: "LangChain Agents", image_path: llmsIcon },
-
-  // DevOps, Networking & Security (CV: Git, Docker, Linux, Kubernetes, Networking, Security)
-  { id: 23, name: "Git", image_path: gitIcon },
-  { id: 24, name: "Docker", image_path: dockerIcon },
-  { id: 25, name: "Linux", image_path: linuxIcon },
-  { id: 26, name: "Kubernetes", image_path: kubernetesIcon },
-  { id: 27, name: "Networking", image_path: networkingIcon },
-  { id: 28, name: "Network Security", image_path: securityIcon },
+const skills: SkillCategoryItem[] = [
+  {
+    id: 1,
+    title: "Languages",
+    name: "Languages",
+    image_path: pythonIcon,
+    subSkills: [
+      { name: "Java", image_path: javaIcon },
+      { name: "C++", image_path: cppIcon },
+      { name: "Python", image_path: pythonIcon },
+      { name: "Rust", image_path: cIcon },
+    ],
+  },
+  {
+    id: 2,
+    title: "Web Dev",
+    name: "Web Dev",
+    image_path: webTechIcon,
+    subSkills: [
+      { name: "HTML / CSS", image_path: webTechIcon },
+      { name: "JavaScript", image_path: jsIcon },
+      { name: "PHP", image_path: phpIcon },
+    ],
+  },
+  {
+    id: 3,
+    title: "Databases",
+    name: "Databases",
+    image_path: postgresIcon,
+    subSkills: [
+      { name: "SQL", image_path: sqliteIcon },
+      { name: "MySQL", image_path: mysqlIcon },
+      { name: "PostgreSQL", image_path: postgresIcon },
+    ],
+  },
+  {
+    id: 4,
+    title: "Frameworks",
+    name: "Frameworks",
+    image_path: reactIcon,
+    subSkills: [
+      { name: "React", image_path: reactIcon },
+      { name: "Vue.js", image_path: astroIcon },
+      { name: "Django", image_path: djangoIcon },
+      { name: "Bootstrap", image_path: bootstrapIcon },
+      { name: "Node.js", image_path: nodeIcon },
+      { name: "Laravel", image_path: flaskIcon },
+    ],
+  },
+  {
+    id: 5,
+    title: "AI & ML",
+    name: "AI & ML",
+    image_path: aiIcon,
+    subSkills: [
+      { name: "Jupyter", image_path: jupyterIcon },
+      { name: "Scikit-learn", image_path: sklearnIcon },
+      { name: "PyTorch", image_path: pytorchIcon },
+      { name: "TensorFlow", image_path: tensorflowIcon },
+      { name: "IBM WatsonX AI", image_path: aiIcon },
+      { name: "LangChain Agents", image_path: llmsIcon },
+    ],
+  },
+  {
+    id: 6,
+    title: "DevOps & Net",
+    name: "DevOps & Net",
+    image_path: dockerIcon,
+    subSkills: [
+      { name: "Git", image_path: gitIcon },
+      { name: "Docker", image_path: dockerIcon },
+      { name: "Linux", image_path: linuxIcon },
+      { name: "Kubernetes", image_path: kubernetesIcon },
+      { name: "Networking", image_path: networkingIcon },
+      { name: "Network Security", image_path: securityIcon },
+    ],
+  },
 ];
 
 export default skills;
