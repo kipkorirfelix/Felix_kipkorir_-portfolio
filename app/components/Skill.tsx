@@ -1,4 +1,4 @@
-import { fontJersey15, fontInter } from "@/lib/font";
+﻿import { fontJersey15, fontInter } from "@/lib/font";
 import Image from "next/image";
 import { cn } from "@/lib/utils";
 import { useLanguage } from "../contexts/language-context";
@@ -22,7 +22,7 @@ function Skill({ id, className = "" }: Props) {
           fontJersey15.className
         )}
       >
-        {selectedSkill?.title}
+        {(selectedSkill?.name ?? (selectedSkill as { title?: string } | undefined)?.title)}
       </span>
 
       <span className="mb-2 mt-1 h-px w-4/5 self-center bg-blue-1" />
@@ -44,3 +44,4 @@ function Skill({ id, className = "" }: Props) {
 }
 
 export default Skill;
+
