@@ -1,5 +1,5 @@
 ﻿/**
- * Contains all English texts
+ * Contains all English texts — synced with CV (FELIX KIPKORIR 1.1)
  */
 
 const textsEn = {
@@ -8,9 +8,9 @@ const textsEn = {
   },
   hero: {
     social: {
-      altGit: "GitHub social media icon",
-      altLinkedin: "Phone contact icon",
-      altMail: "Email social media icon",
+      altGit: "GitHub profile link",
+      altLinkedin: "Phone contact link",
+      altMail: "Email contact link",
     },
     nav: {
       backToTop: "Back to top",
@@ -23,45 +23,45 @@ const textsEn = {
   },
   about: {
     altPicture: "Felix Kipkorir profile picture",
-    desc: "Dedicated Software Engineer with a strong foundation in software development, networking, and artificial intelligence. Skilled in designing, developing, and testing reliable full-stack systems, backend APIs, and applied ML workflows.",
+    desc: "Dedicated and ambitious Software Engineer demonstrating a strong foundation in software development, networking, and artificial intelligence. Skilled in designing, developing, and testing reliable full-stack systems, backend APIs, and applied ML solutions.",
     seeCV: "Download CV",
     timeline: {
       ensimag: {
         name: "Zetech University",
         desc: "BSc in Software Engineering — Graduated 2025",
-        date: "2022 - 2025",
+        date: "Graduated 2025",
       },
       upc: {
         name: "Zetech University",
-        desc: "Electoral System Specialist — Online voting app (PHP/MySQL), Docker, Kubernetes & CI/CD",
+        desc: "Electoral System Specialist — Online voting app (PHP, MySQL), Docker, Kubernetes & CI/CD",
         date: "Sept 2024 - Mar 2025",
       },
       oxyl: {
         name: "Kenya School of Agriculture",
-        desc: "Software Engineer — Student management system (Java/SQL), time-series ML & network security",
+        desc: "Software Engineer — Student management system (Java, SQL), time-series ML & network security",
         date: "Apr 2025 - Aug 2025",
       },
       pictusLabs: {
         name: "Pictus Labs",
         desc: "Technical Software Support — Live production support, bug escalation, QA & client onboarding",
-        date: "Apr 2026 - Present",
+        date: "Apr 2026 - Current",
       },
       aiTrainingDataContributor: {
-        name: "AI & Applied ML / Agents",
-        desc: "Python, Scikit-learn, PyTorch, TensorFlow, IBM WatsonX AI & LangChain agent implementations",
-        date: "2025 - Present",
+        name: "AI Hackathon (IBM) & ITECH Club",
+        desc: "Designed AI agents with IBM WatsonX AI & LangChain; Tech Innovator & Charity NGO Organizing Secretary",
+        date: "Leadership & AI",
       },
       sopra: {
         name: "Home Server & DevOps",
-        desc: "Self-hosted Linux/WSL server with Docker, Nextcloud, Plex, Tailscale & REST APIs",
-        date: "2023 - Present",
+        desc: "Self-hosted server for project hosting, file sharing, media streaming & secure access (Docker, Nextcloud, Plex, Tailscale, Debian/WSL)",
+        date: "Infrastructure",
       },
     },
   },
   projects: {
-    seeMore: "Click to expand",
+    seeMore: "View Repository",
     noDescription: "No description available.",
-    altProjects: "Project illustration",
+    altProjects: "Project preview",
   },
   skills: {
     altSkills: "Icon representing",

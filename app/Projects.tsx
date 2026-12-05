@@ -4,97 +4,51 @@ import { useEffect, useState } from "react";
 import { ParallaxLayer } from "@react-spring/parallax";
 import Project from "./components/Project";
 import { useOnScreen } from "./hooks/useOnScreen";
-import { cn } from "@/lib/utils";
+import { useLanguage } from "./contexts/language-context";
 
-const PROJECT_CARDS = [
-  {
-    id: 1,
-    transitionClass: "transition-all duration-1000 ease-in-out hover:duration-300",
-    hiddenClass: "pointer-events-none opacity-0",
-  },
-  {
-    id: 2,
-    transitionClass:
-      "transition-all delay-300 duration-1000 ease-in-out hover:delay-0 hover:duration-300",
-    hiddenClass: "opacity-0",
-  },
-  {
-    id: 3,
-    transitionClass:
-      "transition-all delay-[600ms] duration-1000 ease-in-out hover:delay-0 hover:duration-300",
-    hiddenClass: "opacity-0",
-  },
-] as const;
-
-type ProjectCardProps = {
-  id: number;
-  isExpanded: boolean;
-  onExpand: (id: number) => void;
-  transitionClass: string;
-  hiddenClass: string;
-};
-
-function AnimatedProjectCard({
-  id,
-  isExpanded,
-  onExpand,
-  transitionClass,
-  hiddenClass,
-}: ProjectCardProps) {
-  const [projectRef, projectVisible] = useOnScreen<HTMLDivElement>();
-
-  return (
-    <Project
-      ref={projectRef}
-      id={id}
-      isExpanded={isExpanded}
-      onExpand={onExpand}
-      className={cn(transitionClass, projectVisible ? "" : hiddenClass)}
-    />
-  );
-}
-
-/** Projects section with expandable cards. */
-function Projects() {
-  const [expandedProjectId, setExpandedProjectId] = useState(-1);
-
-  const handleExpandProject = (id: number) => {
-    if (window.innerWidth > 768) {
-      setExpandedProjectId(-1);
-      return;
-    }
-
-    setExpandedProjectId((currentId) => (currentId === id ? -1 : id));
-  };
+/** Projects section displaying all CV & GitHub projects adaptively across all screens. */
+export default function Projects() {
+  const { projectsData } = useLanguage();
+  const [selectedProject, setSelectedProject] = useState<number>(1);
+  const { ref, isVisible } = useOnScreen<HTMLDivElement>({
+    threshold: 0.1,
+    triggerOnce: true,
+  });
 
   useEffect(() => {
-    const onResize = () => setExpandedProjectId(-1);
-    window.addEventListener("resize", onResize);
-    return () => window.removeEventListener("resize", onResize);
-  }, []);
+    if (projectsData.length > 0 && !projectsData.some((p) => p.id === selectedProject)) {
+      setSelectedProject(projectsData[0].id);
+    }
+  }, [projectsData, selectedProject]);
 
   return (
     <ParallaxLayer
-      offset={2.2}
-      speed={0}
-      className="h-min-[600px] flex items-center justify-center bg-blue-9 dark:bg-blue-4"
+      id="projects"
+      offset={2}
+      speed={0.5}
+      factor={1.2}
+      className="z-10 flex items-center justify-center px-3 py-6 sm:px-6 lg:px-10"
     >
-      <div className="mx-auto flex h-full w-full max-w-7xl flex-col justify-center gap-4 px-4 lg:h-4/5 lg:min-h-[600px] lg:flex-row lg:gap-6 lg:px-8">
-        {PROJECT_CARDS.map((projectCard) => (
-          <AnimatedProjectCard
-            key={projectCard.id}
-            id={projectCard.id}
-            isExpanded={expandedProjectId === projectCard.id}
-            onExpand={handleExpandProject}
-            transitionClass={projectCard.transitionClass}
-            hiddenClass={projectCard.hiddenClass}
-          />
-        ))}
+      <div
+        ref={ref}
+        className={mx-auto flex max-h-[88vh] w-full max-w-7xl flex-col gap-3 overflow-y-auto pr-1 transition-all duration-700 sm:gap-4 }
+      >
+        <div className="grid grid-cols-1 gap-4 sm:grid-cols-2 lg:grid-cols-3">
+          {projectsData.map((project) => (
+            <Project
+              key={project.id}
+              id={project.id}
+              title={project.title}
+              description={project.description}
+              image_path={project.image_path}
+              link={project.link}
+              color={project.color}
+              isSelected={selectedProject === project.id}
+              onSelect={() => setSelectedProject(project.id)}
+            />
+          ))}
+        </div>
       </div>
     </ParallaxLayer>
   );
 }
-
-export default Projects;
-
-

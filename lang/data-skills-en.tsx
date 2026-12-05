@@ -1,94 +1,76 @@
-/**
- * Skills information (English)
+﻿/**
+ * Skills & Tools (English) — matched directly with CV & GitHub stack
  */
 
-import pythonImg from "../public/img/skills/python.svg";
-import scikitLearnImg from "../public/img/skills/scikitlearn.svg";
-import pandasImg from "../public/img/skills/pandas.svg";
-import llmsImg from "../public/img/skills/llms.svg";
-import flaskImg from "../public/img/skills/flask.svg";
-import sqlAlchemyImg from "../public/img/skills/sqlalchemy.svg";
-import restApiImg from "../public/img/skills/rest-api.svg";
-import javaImg from "../public/img/skills/java.svg";
-import javascriptImg from "../public/img/skills/javascript.svg";
-import typescriptImg from "../public/img/skills/typescript.svg";
-import astroImg from "../public/img/skills/astro.svg";
-import tailwindCssImg from "../public/img/skills/tailwindcss.svg";
-import sqliteImg from "../public/img/skills/sqlite.svg";
-import postgresqlImg from "../public/img/skills/postgresql.svg";
-import mysqlImg from "../public/img/skills/mysql.svg";
-import mongodbImg from "../public/img/skills/mongodb.svg";
-import dockerImg from "../public/img/skills/docker.svg";
-import kubernetesImg from "../public/img/skills/kubernetes.svg";
-import linuxImg from "../public/img/skills/linux.svg";
-import homeServerImg from "../public/img/skills/home-server.svg";
-import gitImg from "../public/img/skills/git.svg";
-import githubImg from "../public/img/skills/github.svg";
-import vscodeImg from "../public/img/skills/vscode.svg";
-import kafkaImg from "../public/img/skills/kafka.svg";
+import javaIcon from "../public/img/skills/java.svg";
+import cppIcon from "../public/img/skills/cpp.svg";
+import pythonIcon from "../public/img/skills/python.svg";
+import cIcon from "../public/img/skills/c.svg";
+import webTechIcon from "../public/img/skills/web-tech.svg";
+import jsIcon from "../public/img/skills/javascript.svg";
+import phpIcon from "../public/img/skills/php.svg";
+import mysqlIcon from "../public/img/skills/mysql.svg";
+import postgresIcon from "../public/img/skills/postgresql.svg";
+import sqliteIcon from "../public/img/skills/sqlite.svg";
+import reactIcon from "../public/img/skills/react.svg";
+import astroIcon from "../public/img/skills/astro.svg";
+import djangoIcon from "../public/img/skills/django-rest.svg";
+import bootstrapIcon from "../public/img/skills/bootstrap.svg";
+import nodeIcon from "../public/img/skills/node.svg";
+import flaskIcon from "../public/img/skills/flask.svg";
+import jupyterIcon from "../public/img/skills/jupyter.svg";
+import sklearnIcon from "../public/img/skills/scikitlearn.svg";
+import pytorchIcon from "../public/img/skills/pytorch.svg";
+import tensorflowIcon from "../public/img/skills/tensorflow.svg";
+import aiIcon from "../public/img/skills/ai.svg";
+import llmsIcon from "../public/img/skills/llms.svg";
+import gitIcon from "../public/img/skills/git.svg";
+import dockerIcon from "../public/img/skills/docker.svg";
+import linuxIcon from "../public/img/skills/linux.svg";
+import kubernetesIcon from "../public/img/skills/kubernetes.svg";
+import networkingIcon from "../public/img/skills/networking.svg";
+import securityIcon from "../public/img/skills/cybersecurity.svg";
 
 const skills = [
-  {
-    id: 1,
-    title: "AI & Machine Learning",
-    subSkills: [
-      { name: "Python", image: pythonImg },
-      { name: "scikit-learn", image: scikitLearnImg },
-      { name: "Pandas", image: pandasImg },
-      { name: "LLMs", image: llmsImg },
-    ],
-  },
-  {
-    id: 2,
-    title: "Backend & APIs",
-    subSkills: [
-      { name: "Flask", image: flaskImg },
-      { name: "Java", image: javaImg },
-      { name: "SQLAlchemy", image: sqlAlchemyImg },
-      { name: "REST APIs", image: restApiImg },
-    ],
-  },
+  // Programming Languages (CV: Java, C++, Python, Rust)
+  { id: 1, name: "Java", image_path: javaIcon },
+  { id: 2, name: "C++", image_path: cppIcon },
+  { id: 3, name: "Python", image_path: pythonIcon },
+  { id: 4, name: "Rust", image_path: cIcon },
 
-  {
-    id: 3,
-    title: "Frontend & Web",
-    subSkills: [
-      { name: "JavaScript", image: javascriptImg },
-      { name: "TypeScript", image: typescriptImg },
-      { name: "Astro", image: astroImg },
-      { name: "Tailwind CSS", image: tailwindCssImg },
-    ],
-  },
-  {
-    id: 4,
-    title: "Database Technologies",
-    subSkills: [
-      { name: "SQLite", image: sqliteImg },
-      { name: "PostgreSQL", image: postgresqlImg },
-      { name: "MySQL", image: mysqlImg },
-      { name: "MongoDB", image: mongodbImg },
-    ],
-  },
-  {
-    id: 5,
-    title: "DevOps & Infrastructure",
-    subSkills: [
-      { name: "Docker", image: dockerImg },
-      { name: "Kubernetes", image: kubernetesImg },
-      { name: "Linux", image: linuxImg },
-      { name: "Home Server", image: homeServerImg },
-    ],
-  },
-  {
-    id: 6,
-    title: "Essential Engineering Tools",
-    subSkills: [
-      { name: "Git", image: gitImg },
-      { name: "GitHub", image: githubImg },
-      { name: "VS Code", image: vscodeImg },
-      { name: "Kafka", image: kafkaImg },
-    ],
-  },
+  // Web Development (CV: HTML, JavaScript, CSS, PHP)
+  { id: 5, name: "HTML / CSS", image_path: webTechIcon },
+  { id: 6, name: "JavaScript", image_path: jsIcon },
+  { id: 7, name: "PHP", image_path: phpIcon },
+
+  // Databases (CV: SQL, MySQL, PostgreSQL)
+  { id: 8, name: "SQL", image_path: sqliteIcon },
+  { id: 9, name: "MySQL", image_path: mysqlIcon },
+  { id: 10, name: "PostgreSQL", image_path: postgresIcon },
+
+  // Frameworks (CV: React, Vue.js, Django, Bootstrap, Node.js, Laravel)
+  { id: 11, name: "React", image_path: reactIcon },
+  { id: 12, name: "Vue.js", image_path: astroIcon },
+  { id: 13, name: "Django", image_path: djangoIcon },
+  { id: 14, name: "Bootstrap", image_path: bootstrapIcon },
+  { id: 15, name: "Node.js", image_path: nodeIcon },
+  { id: 16, name: "Laravel", image_path: flaskIcon },
+
+  // Artificial Intelligence (CV: Jupyter, Scikit-learn, PyTorch, TensorFlow, WatsonX/LangChain)
+  { id: 17, name: "Jupyter", image_path: jupyterIcon },
+  { id: 18, name: "Scikit-learn", image_path: sklearnIcon },
+  { id: 19, name: "PyTorch", image_path: pytorchIcon },
+  { id: 20, name: "TensorFlow", image_path: tensorflowIcon },
+  { id: 21, name: "IBM WatsonX AI", image_path: aiIcon },
+  { id: 22, name: "LangChain Agents", image_path: llmsIcon },
+
+  // DevOps, Networking & Security (CV: Git, Docker, Linux, Kubernetes, Networking, Security)
+  { id: 23, name: "Git", image_path: gitIcon },
+  { id: 24, name: "Docker", image_path: dockerIcon },
+  { id: 25, name: "Linux", image_path: linuxIcon },
+  { id: 26, name: "Kubernetes", image_path: kubernetesIcon },
+  { id: 27, name: "Networking", image_path: networkingIcon },
+  { id: 28, name: "Network Security", image_path: securityIcon },
 ];
 
 export default skills;
