@@ -1,9 +1,14 @@
-﻿export type SocialKind = "git" | "linkedin" | "mail";
+﻿import type { StaticImageData } from "next/image";
+import githubBadge from "../public/img/social_media/github-badge.svg";
+import linkedinBadge from "../public/img/social_media/linkedin-badge.svg";
+import mailBadge from "../public/img/social_media/mail-badge.svg";
+
+export type SocialKind = "git" | "linkedin" | "mail";
 
 export interface SocialMediaItem {
   num: number;
   kind: SocialKind;
-  svgSrc: string;
+  svgSrc: StaticImageData;
   href: string;
   download?: boolean;
 }
@@ -12,19 +17,19 @@ export const SOCIAL_MEDIA_ITEMS: SocialMediaItem[] = [
   {
     num: 1,
     kind: "git",
-    svgSrc: "/img/social_media/github-badge.svg",
+    svgSrc: githubBadge,
     href: "https://github.com/kipkorirfelix",
   },
   {
     num: 2,
     kind: "linkedin",
-    svgSrc: "/img/social_media/linkedin-badge.svg",
+    svgSrc: linkedinBadge,
     href: "tel:+254797751084",
   },
   {
     num: 3,
     kind: "mail",
-    svgSrc: "/img/social_media/mail-badge.svg",
+    svgSrc: mailBadge,
     href: "mailto:Felixtyler530@gmail.com",
   },
 ];
