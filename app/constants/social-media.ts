@@ -1,7 +1,7 @@
 ﻿import type { StaticImageData } from "next/image";
-import githubBadge from "../public/img/social_media/github-badge.svg";
-import linkedinBadge from "../public/img/social_media/linkedin-badge.svg";
-import mailBadge from "../public/img/social_media/mail-badge.svg";
+import githubBadge from "../../public/img/social_media/github-badge.svg";
+import linkedinBadge from "../../public/img/social_media/linkedin-badge.svg";
+import mailBadge from "../../public/img/social_media/mail-badge.svg";
 
 export type SocialKind = "git" | "linkedin" | "mail";
 
