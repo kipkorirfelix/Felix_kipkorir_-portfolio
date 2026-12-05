@@ -4,11 +4,10 @@ import { useEffect, useState } from "react";
 import { ParallaxLayer } from "@react-spring/parallax";
 import Project from "./components/Project";
 import { useOnScreen } from "./hooks/useOnScreen";
-import { useLanguage } from "./contexts/language-context";
+import projectsData from "../lang/data-projects-en";
 
 /** Projects section displaying all CV & GitHub projects adaptively across all screens. */
 export default function Projects() {
-  const { projectsData } = useLanguage();
   const [selectedProject, setSelectedProject] = useState<number>(1);
   const { ref, isVisible } = useOnScreen<HTMLDivElement>({
     threshold: 0.1,
@@ -19,7 +18,7 @@ export default function Projects() {
     if (projectsData.length > 0 && !projectsData.some((p) => p.id === selectedProject)) {
       setSelectedProject(projectsData[0].id);
     }
-  }, [projectsData, selectedProject]);
+  }, [selectedProject]);
 
   return (
     <ParallaxLayer

@@ -32,7 +32,7 @@ function Skill({ id, className = "" }: Props) {
           <div key={index} className="mb-2 flex flex-row items-center">
             <Image
               alt={`${texts.skills.altSkills} ${subSkill.name}`}
-              src={(subSkill.image ?? (subSkill as { image_path?: StaticImageData }).image_path)}
+              src={((subSkill.image ?? (subSkill as { image_path?: StaticImageData }).image_path) ?? (subSkill as { image_path?: StaticImageData }).image_path)}
               className="w-7"
             />
             <span className={cn(fontInter.className, "ml-2 text-sm")}>{subSkill.name}</span>
@@ -44,6 +44,7 @@ function Skill({ id, className = "" }: Props) {
 }
 
 export default Skill;
+
 
 
 
