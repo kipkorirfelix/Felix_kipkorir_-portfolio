@@ -1,3 +1,5 @@
+﻿"use client";
+
 import { ParallaxLayer } from "@react-spring/parallax";
 import { useRef, useState } from "react";
 import SocialMedia from "./SocialMedia";
@@ -85,3 +87,4 @@ export default function SocialMediaBar({ speed }: Props) {
     </ParallaxLayer>
   );
 }
+

@@ -1,3 +1,5 @@
+﻿"use client";
+
 import Image from "next/image";
 import { RefObject, useEffect, useState } from "react";
 import { IParallax, ParallaxLayer } from "@react-spring/parallax";
@@ -70,3 +72,4 @@ function ScrollDownArrow({ scrollThreshold = 30, parallaxRef }: Props) {
 }
 
 export default ScrollDownArrow;
+

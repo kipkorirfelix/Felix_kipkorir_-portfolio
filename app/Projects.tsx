@@ -1,4 +1,6 @@
-﻿import { useEffect, useState } from "react";
+﻿"use client";
+
+import { useEffect, useState } from "react";
 import { ParallaxLayer } from "@react-spring/parallax";
 import Project from "./components/Project";
 import { useOnScreen } from "./hooks/useOnScreen";
@@ -94,4 +96,5 @@ function Projects() {
 }
 
 export default Projects;
+
 
