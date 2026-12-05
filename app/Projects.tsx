@@ -9,10 +9,7 @@ import projectsData from "../lang/data-projects-en";
 /** Projects section displaying all CV & GitHub projects adaptively across all screens. */
 export default function Projects() {
   const [selectedProject, setSelectedProject] = useState<number>(1);
-  const [ref, isVisible] = useOnScreen<HTMLDivElement>({
-    threshold: 0.1,
-    triggerOnce: true,
-  });
+  const [ref, isVisible] = useOnScreen<HTMLDivElement>(0.1);
 
   useEffect(() => {
     if (projectsData.length > 0 && !projectsData.some((p) => p.id === selectedProject)) {
